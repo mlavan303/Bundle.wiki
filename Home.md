@@ -1,6 +1,6 @@
 # MC Bundle
 
-Adds an Crafting Recipe for the Bunlde Item in Minecraft 1.17 and all Snapshots up to 21w42a (1.18)
+Adds an crafting recipe for the bunlde item in Minecraft 1.17 and all snapshots up to 21w42a (1.18)
 
 ![Bundle Recipe](https://github.com/mlavan303/Pictures/blob/main/bundle_recipe.png)
 
